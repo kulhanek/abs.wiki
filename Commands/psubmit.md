@@ -1,15 +1,15 @@
-Submit a job into a batch system
+Submit a job into a batch system. This command is member of [user commands](Commands#user-commands].
 
-## Syntax ##
+### Syntax ###
 ```bash
 psubmit [OPTIONS] [--] <queue/alias> <jobscript/jobinput> [resource1 [resource2 ...]]
 ```  
 
-## Description ##
+### Description ###
 
-## Arguments ##
+### Arguments ###
 
 
-## Options ##
+### Options ###
 
 
