@@ -1,5 +1,3 @@
-# Commands #
-
 ## User commands ##
 | command | description |
 | --- | --- |
