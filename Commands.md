@@ -1,6 +1,7 @@
 ## User commands ##
 The following commands represent stable user interface to ABS. All of then except infinity-env begans with character 'p':
 
+| | |
 | --- | --- |
 | [psubmit](psubmit) | submit a job into a batch system |
 | [pinfo](pinfo) | show job status |
