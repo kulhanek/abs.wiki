@@ -3,7 +3,7 @@ The following commands represent stable user interafce to ABS:
  
 | command | description |
 | --- | --- |
-| [psubmit](Commands/psubmit) | submit a job into a batch system |
+| [psubmit](/Commands/psubmit) | submit a job into a batch system |
 | pinfo | show job status |
 | psync | synchronize job data between job working and input directories |
 | pgo | go into job working or input directory | 
