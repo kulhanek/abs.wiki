@@ -1,5 +1,5 @@
 ## User commands ##
-The following commands represent stable user interafce to ABS:
+The following commands represent stable user interface to ABS:
  
 | command | description |
 | --- | --- |
@@ -13,7 +13,7 @@ The following commands represent stable user interafce to ABS:
 | pqueues | show batch queues |
 | pnodes | show computational nodes |
 | pqstat | show all jobs |
-| pjobs | show jobs owned by an user |
+| pjobs | show jobs owned by a user |
 | infinity-env | a shell for Infinity jobs |
 
 ## Internal commands ##
