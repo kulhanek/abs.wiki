@@ -6,10 +6,10 @@ psubmit [OPTIONS] [--] <queue/alias> <jobscript/jobinput> [resource1 [resource2 
 ```  
 
 ### Description ###
-Submit a job, which is specified either as a __jobscript__ or __jobinput__ for [autodetected jobs](Auto-Detected-Jobs), into a batch server. The batch server is determined from a __queue__ or __alias__. Requested resources are read from the alias if specified or from arguments after the job script or input specification.
+Submit a job, which is specified either as a _jobscript_ or _jobinput_ for [autodetected jobs](Auto-Detected-Jobs), into a batch server. The batch server is determined from a _queue_ or _alias_. Requested resources are read from the alias if specified or from arguments following the job script or input specification.
 
 ### Arguments ###
-| queue | |
+| queue | This argument determines queue destination for submited job. The queue can be specified in the form of _queue_, _queue[@server]_, and _queue[@X]_, where _X_ is a short batch server name. Queueus accessible to the current user can be listed by the [pqueus](pqueues) command. |
 | alias | |
 | jobscript | |
 | jobinput | |
