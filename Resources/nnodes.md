@@ -6,3 +6,4 @@ nnodes=NUMBER
 ```
 
 ### Description ###
+NUMBER is total number of chunks. The dafult value is 1.

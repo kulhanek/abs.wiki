@@ -7,3 +7,4 @@ ncpus=NUMBER
 ```
 
 ### Description ###
+NUMBER is total amount of requested CPU cores. The dafult value is 1.
