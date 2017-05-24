@@ -1,21 +1,27 @@
 ## User commands ##
-The following commands represent stable user interface to ABS. All of then except infinity-env begans with character 'p':
+All commands that are prefixed with the _p_ character form a stable user interface to ABS:
 
-| | |
+| Command | Description |
 | --- | --- |
-| [psubmit](psubmit) | submit a job into a batch system |
+| job management ||
+| [psubmit](psubmit) | submit job into batch system |
 | [pinfo](pinfo) | show job status |
-| [pinfo](pinfo) | synchronize job data between job working and input directories |
 | [pgo](pgo) | go into job working or input directory | 
+| [pkill](pkill) | kill job |
 | [pstatus](pstatus) | show short job status |
+| [presubmit](presubmit) | resubmit job into batch system |
+| [infinity-env](infinity-env) | shell for job scripts |
+| job data management ||
+| [psync](psync) | synchronize job data between job working and input directories |
 | [parchive](parchive) | manage job archive data |
-| [presubmit](presubmit) | resubmit a job into a batch system |
-| [pqueues](pqueues) | show batch queues |
-| [pnodes](pnodes) | show computational nodes |
+| job collections ||
+| [pcollection](pcollection) | manage job collections |
+| batch system ||
+| [pjobs](pjobs) | show jobs owned by user |
 | [pqstat](pqstat) | show all jobs |
-| [pjobs](pjobs) | show jobs owned by a user |
-| [infinity-env](infinity-env) | a shell for Infinity jobs |
-
+| [pnodes](pnodes) | show computational nodes |
+| [pkillall](pkillall) | kill jobs by search criteria |
+| [pqueues](pqueues) | show batch queues |
 
 ## Internal commands ##
 Internal commands should not be used directly by users as they can be removed from ABS or their syntax can be changed without a prior notice.    
