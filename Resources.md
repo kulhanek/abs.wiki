@@ -1,7 +1,7 @@
 | Resource | Description |
 | --- | --- |
 | [account](account) | account name for job accounting |
-| [batchgroup](batchgroup) | unix group for job running at computaional node(s) |
+| [batchgroup](batchgroup) | unix group for job running at computational node(s) |
 | [gpucap](gpucap) | GPU capabilities |
 | [datain](datain) | stagein data transfer mode |
 | [dataout](dataout) | stageout data transfer mode |
