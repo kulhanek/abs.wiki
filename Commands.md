@@ -5,7 +5,7 @@ All commands that are prefixed with the _p_ character, [inifinity-env](infinity-
 | --- | --- |
 | [abs-config](abs-config) | menu driven configuration of ABS |
 | [infinity-env](infinity-env) | shell for job scripts |
-[ [paliases](paliases) | management of resource alliases |
+| [paliases](paliases) | management of resource alliases |
 | [parchive](parchive) | manage job archive data |
 | [pcollection](pcollection) | manage job collections |
 | [pgo](pgo) | go into job working or input directory | 
