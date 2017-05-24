@@ -13,11 +13,11 @@
 | [ngpus](ngpus) | number of GPUs |
 | [nnodes](nnodes) | number of computational nodes |
 | [place](place) | chunk placement mode |
-| [props](props) | properties of computational nodes ]
-| [select](select) | chunk specification ] 
+| [props](props) | properties of computational nodes |
+| [select](select) | chunk specification |
 | [storagegroup](storagegroup) | unix group for job input directory |
 | [umask](umask) | user creation mode mask |
-| [walltime](walltime) | maximum walltime of job execution ]
+| [walltime](walltime) | maximum walltime of job execution |
 | [workdir](workdir) | type of working directory |
 | [worksize](worksize) | work size |
 | [worksizepercpu](worksizepercpu) | work size per CPU core |
