@@ -1,6 +1,8 @@
+mem is a [resource](Resources) specification for the [psubmit](psubmit) command.
+
 ### Syntax ###
 ```bash
-mum=VALUE[unit]
+mem=VALUE[unit]
 ```
 
 ### Description ###
